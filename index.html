@@ -128,6 +128,12 @@
   .plan.life{border-color:var(--gold)}
   .plan.life .bdg{background:var(--win);color:#fff}
 
+  /* Telegram updates group strip */
+  .upd{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:24px;padding:18px 24px;border-radius:var(--r);background:#fff;border:1.5px dashed #9aa3ad}
+  .upd strong{display:block;font:700 1.15rem var(--f-d)}
+  .upd span{color:var(--muted);font-size:.92rem}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+
   /* Access + footer */
   .foot{background:var(--ink);color:#c5ccd5;padding:64px 0 28px}
   .fg{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;margin-bottom:40px}
@@ -358,6 +364,10 @@
         <button type="button" class="btn btn-upi" data-plan="Lifetime Plan" data-price="1999">Pay via UPI</button>
       </article>
     </div>
+    <div class="upd">
+      <div><strong>Indicator updates Telegram group me</strong><span>Naye updates aur announcements ke liye group join kar lein.</span></div>
+      <a href="https://t.me/+LuIjbrXC9osxNTQ1" target="_blank" rel="noopener noreferrer" class="btn tg">Join Updates Group</a>
+    </div>
   </div>
 </main>
 
@@ -377,9 +387,13 @@
         <h3>Contact on Telegram</h3>
         <ul class="ct">
           <li>Telegram: <a href="https://t.me/your_telegram_handle" target="_blank" rel="noopener noreferrer">@your_telegram_handle</a></li>
+          <li>Updates group: <a href="https://t.me/+LuIjbrXC9osxNTQ1" target="_blank" rel="noopener noreferrer">Telegram channel link</a></li>
           <li>Email: <a href="mailto:support@yourdomain.com">support@yourdomain.com</a></li>
         </ul>
-        <a href="https://t.me/your_telegram_handle" target="_blank" rel="noopener noreferrer" class="btn tg">Message on Telegram</a>
+        <div class="btns">
+          <a href="https://t.me/your_telegram_handle" target="_blank" rel="noopener noreferrer" class="btn tg">Message on Telegram</a>
+          <a href="https://t.me/+LuIjbrXC9osxNTQ1" target="_blank" rel="noopener noreferrer" class="btn tg">Join Updates Group</a>
+        </div>
       </div>
     </div>
     <div class="fb">
